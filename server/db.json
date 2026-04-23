@@ -1,0 +1,62 @@
+{
+  "board": {
+    "id": "board-1",
+    "title": "My Kanban Board"
+  },
+  "columns": [
+    {
+      "id": "column-1",
+      "title": "To Do",
+      "order": 0,
+      "boardId": "board-1"
+    },
+    {
+      "id": "column-2",
+      "title": "In Progress",
+      "order": 1,
+      "boardId": "board-1"
+    },\n    {
+      "id": "column-3",
+      "title": "Done",
+      "order": 2,
+      "boardId": "board-1"
+    }
+  ],
+  "cards": [
+    {
+      "id": "card-1",
+      "title": "Setup project structure",
+      "description": "Create frontend and backend folders",
+      "columnId": "column-1",
+      "order": 0
+    },
+    {
+      "id": "card-2",
+      "title": "Implement drag-and-drop",
+      "description": "Use react-beautiful-dnd",
+      "columnId": "column-1",
+      "order": 1
+    },
+    {
+      "id": "card-3",
+      "title": "Develop backend API",
+      "description": "Endpoints for columns and cards",
+      "columnId": "column-2",
+      "order": 0
+    },
+    {
+      "id": "card-4",
+      "title": "Integrate API with frontend",
+      "description": "Fetch and update board data",
+      "columnId": "column-2",
+      "order": 1
+    },
+    {
+      "id": "card-5",
+      "title": "Add Tailwind CSS styling",
+      "description": "Make it look good!",
+      "columnId": "column-3",
+      "order": 0
+    }
+  ]
+}
